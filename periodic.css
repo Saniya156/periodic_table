@@ -1,0 +1,865 @@
+ * {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    width: 100svw;
+    height: 100svh;
+    overflow-x: hidden;
+    color:white;
+    background-color:black;
+}
+
+.parent {
+    width: 100%;
+    height: 100%;
+}
+
+.p1 {
+    width: 99%;
+    height: 70%;
+    position: relative;
+    right: 1%;
+    left: 0.5%;
+}
+
+.p2 {
+    width: 100%;
+    height: 30%;
+}
+
+.a {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 15%;
+}
+
+.b {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 15%;
+}
+
+.c {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 15%;
+}
+
+.d {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 15%;
+}
+
+.e {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 10%;
+}
+
+.f {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 15%;
+}
+
+.g {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 15%;
+}
+
+.z1 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.z2 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.y1 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.y2 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.a1,
+.a3 {
+    width: 60px;
+    height: 100%;
+    border-radius: 2px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border: 1px solid black;
+}
+.a1:hover{
+    transform: scale(1.3);
+}
+.a3:hover{
+    transform: scale(1.3);
+}
+.a2 {
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    text-decoration: underline;
+        border: 1px solid black;
+}
+
+.b1,
+.b2,
+.b3,
+.b4,
+.b5,
+.b6,
+.b7,
+.b8 {
+    width: 60px;
+    height: 100%;
+    border-radius: 2px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+        border: 1px solid black;
+}
+.b1:hover{
+    transform: scale(1.3);
+}
+.b2:hover {
+    transform: scale(1.3);
+}
+.b3:hover {
+    transform: scale(1.3);
+}
+.b4:hover {
+    transform: scale(1.3);
+}
+.b5:hover {
+    transform: scale(1.3);
+}
+.b6:hover {
+    transform: scale(1.3);
+}
+.b7:hover {
+    transform: scale(1.3);
+}
+
+.c1,
+.c2,
+.c3,
+.c4,
+.c5,
+.c6,
+.c7,
+.c8 {
+    width: 60px;
+    height: 100%;
+    border-radius: 2px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+        border: 1px solid black;
+}
+.c1:hover {
+    transform: scale(1.3);
+}
+
+.c2:hover {
+    transform: scale(1.3);
+}
+
+.c3:hover {
+    transform: scale(1.3);
+}
+
+.c4:hover {
+    transform: scale(1.3);
+}
+
+.c5:hover {
+    transform: scale(1.3);
+}
+
+.c6:hover {
+    transform: scale(1.3);
+}
+
+.c7:hover {
+    transform: scale(1.3);
+}
+
+
+.d1,
+.d2,
+.d3,
+.d4,
+.d5,
+.d6,
+.d7,
+.d8,
+.d9,
+.d10,
+.d11,
+.d12,
+.d13,
+.d14,
+.d15,
+.d16,
+.d17,
+.d18 {
+    width: 60px;
+    height: 100%;
+    border-radius: 2px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+        border: 1px solid black;
+}
+.d1:hover {
+    transform: scale(1.3);
+}
+
+.d2:hover {
+    transform: scale(1.3);
+}
+
+.d3:hover {
+    transform: scale(1.3);
+}
+
+.d4:hover {
+    transform: scale(1.3);
+}
+
+.d5:hover {
+    transform: scale(1.3);
+}
+
+.d6:hover {
+    transform: scale(1.3);
+}
+
+.d7:hover {
+    transform: scale(1.3);
+}
+.d8:hover {
+    transform: scale(1.3);
+}
+
+.d9:hover {
+    transform: scale(1.3);
+}
+
+.d10:hover {
+    transform: scale(1.3);
+}
+
+.d11:hover {
+    transform: scale(1.3);
+}
+
+.d12:hover {
+    transform: scale(1.3);
+}
+
+.d13:hover {
+    transform: scale(1.3);
+}
+
+.d14:hover {
+    transform: scale(1.3);
+}
+.d15:hover {
+    transform: scale(1.3);
+}
+
+.d16:hover {
+    transform: scale(1.3);
+}
+
+.d17:hover {
+    transform: scale(1.3);
+}
+
+.d18:hover {
+    transform: scale(1.3);
+}
+.e1,
+.e2,
+.e3,
+.e4,
+.e5,
+.e6,
+.e7,
+.e8,
+.e9,
+.e10,
+.e11,
+.e12,
+.e13,
+.e14,
+.e15,
+.e16,
+.e17,
+.e18 {
+    width: 60px;
+    height: 100%;
+    border-radius: 2px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+        border: 1px solid black;
+}
+.e1:hover {
+    transform: scale(1.3);
+}
+
+.e2:hover {
+    transform: scale(1.3);
+}
+
+.e3:hover {
+    transform: scale(1.3);
+}
+
+.e4:hover {
+    transform: scale(1.3);
+}
+
+.e5:hover {
+    transform: scale(1.3);
+}
+
+.e6:hover {
+    transform: scale(1.3);
+}
+
+.e7:hover {
+    transform: scale(1.3);
+}
+.e8:hover {
+    transform: scale(1.3);
+}
+
+.e9:hover {
+    transform: scale(1.3);
+}
+
+.e10:hover {
+    transform: scale(1.3);
+}
+
+.e11:hover {
+    transform: scale(1.3);
+}
+.e12:hover {
+    transform: scale(1.3);
+}
+
+.e13:hover {
+    transform: scale(1.3);
+}
+
+.e14:hover {
+    transform: scale(1.3);
+}
+
+.e15:hover {
+    transform: scale(1.3);
+}
+.e16:hover {
+    transform: scale(1.3);
+}
+
+.e17:hover {
+    transform: scale(1.3);
+}
+
+.e18:hover {
+    transform: scale(1.3);
+}
+
+.f1,
+.f2,
+.f3,
+.f4,
+.f5,
+.f6,
+.f7,
+.f8,
+.f9,
+.f10,
+.f11,
+.f12,
+.f13,
+.f14,
+.f15,
+.f16,
+.f17,
+.f18 {
+    width: 60px;
+    height: 100%;
+    border-radius: 2px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+        border: 1px solid black;
+}
+.f1:hover {
+    transform: scale(1.3);
+}
+
+.f2:hover {
+    transform: scale(1.3);
+}
+
+.f3:hover {
+    transform: scale(1.3);
+}
+
+.f4:hover {
+    transform: scale(1.3);
+}
+
+.f5:hover {
+    transform: scale(1.3);
+}
+
+.f6:hover {
+    transform: scale(1.3);
+}
+
+.f7:hover {
+    transform: scale(1.3);
+}
+.f8:hover {
+    transform: scale(1.3);
+}
+
+.f9:hover {
+    transform: scale(1.3);
+}
+
+.f10:hover {
+    transform: scale(1.3);
+}
+
+.f11:hover {
+    transform: scale(1.3);
+}
+
+.f12:hover {
+    transform: scale(1.3);
+}
+
+.f13:hover {
+    transform: scale(1.3);
+}
+
+.f14:hover {
+    transform: scale(1.3);
+}
+.f15:hover {
+    transform: scale(1.3);
+}
+
+.f16:hover {
+    transform: scale(1.3);
+}
+.f17:hover {
+    transform: scale(1.3);
+}
+
+.f18:hover {
+    transform: scale(1.3);
+}
+.g1,
+.g2,
+.g3,
+.g4,
+.g5,
+.g6,
+.g7,
+.g8,
+.g9,
+.g10,
+.g11,
+.g12,
+.g13,
+.g14,
+.g15,
+.g16,
+.g17,
+.g18 {
+    width: 60px;
+    height: 100%;
+    border-radius: 2px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+        border: 1px solid black;
+}
+.g1:hover {
+    transform: scale(1.3);
+}
+
+.g2:hover {
+    transform: scale(1.3);
+}
+
+.g3:hover {
+    transform: scale(1.3);
+}
+
+.g4:hover {
+    transform: scale(1.3);
+}
+
+.g5:hover {
+    transform: scale(1.3);
+}
+
+.g6:hover {
+    transform: scale(1.3);
+}
+
+.g7:hover {
+    transform: scale(1.3);
+}
+.g8:hover {
+    transform: scale(1.3);
+}
+
+.g9:hover {
+    transform: scale(1.3);
+}
+
+.g10:hover {
+    transform: scale(1.3);
+}
+
+.g11:hover {
+    transform: scale(1.3);
+}
+
+.g12:hover {
+    transform: scale(1.3);
+}
+
+.g13:hover {
+    transform: scale(1.3);
+}
+.g14:hover {
+    transform: scale(1.3);
+}
+
+.g15:hover {
+    transform: scale(1.3);
+}
+
+.g16:hover {
+    transform: scale(1.3);
+}
+
+.g17:hover {
+    transform: scale(1.3);
+}
+
+.g18:hover {
+    transform: scale(1.3);
+}
+
+
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6,
+.h7,
+.h8,
+.h9,
+.h10,
+.h11,
+.h12,
+.h13,
+.h14,
+.h15,
+.a1 {
+    width: 60px;
+    height: 100%;
+    border-radius: 2px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(140, 140, 240);
+    cursor: pointer;
+        border: 1px solid black;
+}
+.h1:hover {
+    transform: scale(1.3);
+}
+
+.h2:hover {
+    transform: scale(1.3);
+}
+
+.h3:hover {
+    transform: scale(1.3);
+}
+
+.h4:hover {
+    transform: scale(1.3);
+}
+
+.h5:hover {
+    transform: scale(1.3);
+}
+
+.h6:hover {
+    transform: scale(1.3);
+}
+
+.h7:hover {
+    transform: scale(1.3);
+}
+
+.h8:hover {
+    transform: scale(1.3);
+}
+
+.h9:hover {
+    transform: scale(1.3);
+}
+.h10:hover {
+    transform: scale(1.3);
+}
+
+.h11:hover {
+    transform: scale(1.3);
+}
+
+.h12:hover {
+    transform: scale(1.3);
+}
+
+.h13:hover {
+    transform: scale(1.3);
+}
+
+.h14:hover {
+    transform: scale(1.3);
+}
+
+.h15:hover {
+    transform: scale(1.3);
+}
+
+.a3{
+    background-color:rgb(140, 140, 240) ;
+}
+
+.i1,
+.i2,
+.i3,
+.i4,
+.i5,
+.i6,
+.i7,
+.i8,
+.i9,
+.i10,
+.i11,
+.i12,
+.i13,
+.i14,
+.i15 {
+    font-size: 20px;
+    width: 60px;
+    height: 100%;
+    border-radius: 2px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: brown;
+    cursor: pointer;
+        border: 1px solid black;
+}
+.i1:hover {
+    transform: scale(1.3);
+}
+
+.i2:hover {
+    transform: scale(1.3);
+}
+
+.i3:hover {
+    transform: scale(1.3);
+}
+
+.i4:hover {
+    transform: scale(1.3);
+}
+
+.i5:hover {
+    transform: scale(1.3);
+}
+
+.i6:hover {
+    transform: scale(1.3);
+}
+
+.i7:hover {
+    transform: scale(1.3);
+}
+
+.i8:hover {
+    transform: scale(1.3);
+}
+
+.i9:hover {
+    transform: scale(1.3);
+}
+
+.i10:hover {
+    transform: scale(1.3);
+}
+
+.i11:hover {
+    transform: scale(1.3);
+}
+
+.i12:hover {
+    transform: scale(1.3);
+}
+
+.i13:hover {
+    transform: scale(1.3);
+}
+
+.i14:hover {
+    transform: scale(1.3);
+}
+
+.i15:hover {
+    transform: scale(1.3);
+}
+
+
+.m {
+    height: 100%;
+    width: 100%;
+    position: relative;
+    left: 35%;
+    top: 10%;
+}
+
+.h {
+    width: 100%;
+    height: 40%;
+    display: flex;
+    position: relative;
+}
+
+.i {
+    width: 100%;
+    height: 40%;
+    display: flex;
+    position: relative;
+}
+
+.b1,
+.c1,
+.d1,
+.e1,
+.e2,
+.f1,
+.f2,
+.g1,
+.g2 {
+    background-color: rgb(178, 187, 178);
+}
+
+.b2,
+.c2,
+.d2 {
+    background-color: brown;
+}
+
+.d3,
+.e3,
+.f3,
+.g3 {
+    background-color: rgb(77, 107, 189);
+}
+
+.d4,
+.d5,
+.d6,
+.d7,
+.d8,
+.d9,
+.d10,
+.d11,
+.d12 {
+    background-color: rgb(93, 25, 93);
+}
+.d14,.d15,.d16,.d17,.d18{
+    background-color: pink;
+}
+.e4,.e5,.e6,.e7,.e8,.e9,.e10,.e11,.e12,.e14,.e15,.e16,.e17,.e18{
+    background-color: gray;
+}
+.f4,.f5,.f6,.f7,.f8,.f9,.f10,.f11,.f12,.f14,.f15,.f16,.f17,.f18{
+    background-color: burlywood;
+}
+.g4,.g5,.g6,.g7,.g8,.g9,.g10,.g11,.g12,.g14,.g15,.g16,.g17,.g18 {
+    background-color:violet;
+}
+.b4,.b5,.b6,.b7,.b8,.c4,.c5{
+    background-color: rgb(155, 112, 196);
+}
+.b3,.c3,.d13,.d14,.e13,.e14,.f15,.f16,.f17,.f18,.f13,.f14,.g13,.g14{
+    background-color:lightcoral;
+}
+.c6,.c7,.c8{
+    background-color:pink;
+
+    }
+.g7,.g8,.g9,.g10,.g11,.g12,.g13,.g14,.g15,.g16,.g17,.g18{
+    background-color:rgb(110, 245, 128);
+}
